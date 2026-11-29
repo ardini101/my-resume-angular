@@ -1,0 +1,201 @@
+
+/* =====================================
+   PAGE INTRODUCTION
+===================================== */
+
+.page-intro {
+  margin-bottom: 30px;
+  padding: 35px 38px;
+  background: linear-gradient(135deg, #244C3A, #315D45);
+  border-radius: 12px;
+  color: #FFFFFF;
+}
+
+.page-intro h2 {
+  color: #FFFFFF;
+  font-size: 28px;
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 10px;
+}
+
+.page-intro p {
+  color: #E5EDE5;
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+/* =====================================
+   SECTION HEADINGS
+===================================== */
+
+section h2 {
+  color: #244C3A;
+}
+
+section h3 {
+  color: #315D45;
+}
+
+/* =====================================
+   EXPERIENCE TIMELINE
+===================================== */
+
+.resume-item {
+  position: relative;
+  margin-left: 8px;
+  padding: 5px 0 28px 28px;
+  border-left: 2px solid #DCE6D9;
+}
+
+.resume-item::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: -7px;
+  width: 12px;
+  height: 12px;
+  background: #66836A;
+  border: 2px solid #FFFFFF;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #DCE6D9;
+}
+
+.resume-item:last-child {
+  border-left-color: transparent;
+  padding-bottom: 0;
+}
+
+.resume-item h3 {
+  font-size: 18px;
+  margin-bottom: 7px;
+}
+
+.organisation {
+  color: #66836A;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.item-meta {
+  display: inline-block;
+  color: #52775B;
+  background: #F0F3EC;
+  border: 1px solid #DFE7DC;
+  padding: 5px 11px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.resume-item ul {
+  margin-top: 12px;
+}
+
+.resume-item li {
+  color: #59635B;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* =====================================
+   PAGE SPACING
+===================================== */
+
+section {
+  margin-bottom: 28px;
+}
+
+section:last-child {
+  margin-bottom: 0;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 600px) {
+
+  .page-intro {
+    padding: 28px 22px;
+  }
+
+  .page-intro h2 {
+    font-size: 23px;
+  }
+
+  .resume-item {
+    padding-left: 22px;
+  }
+}
+
+/* =====================================
+   HOBBIES & INTERESTS
+===================================== */
+
+.hobbies-section {
+  margin-top: 30px;
+}
+
+.hobbies-description {
+  color: #68736A;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.hobbies-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.hobby-card {
+  background: #F8F9F5;
+  border: 1px solid #E5E9E2;
+  border-radius: 10px;
+  padding: 25px;
+  transition: all 0.3s ease;
+}
+
+.hobby-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(36, 76, 58, 0.08);
+  border-color: #A8BBA6;
+}
+
+.hobby-number {
+  display: inline-block;
+  color: #66836A;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 15px;
+}
+
+.hobby-card h3 {
+  color: #244C3A;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.hobby-card p {
+  color: #68736A;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+  .hobbies-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hobby-card {
+    padding: 22px;
+  }
+}

@@ -1,0 +1,178 @@
+
+/* =====================================
+   PAGE INTRODUCTION
+===================================== */
+
+.page-intro {
+  background: linear-gradient(135deg, #244C3A, #315D45);
+  padding: 40px;
+  border-radius: 12px;
+  color: #FFFFFF;
+  margin-bottom: 30px;
+}
+
+.page-intro h2 {
+  color: #FFFFFF;
+  font-size: 28px;
+  border: none;
+  padding: 0;
+  margin-bottom: 10px;
+}
+
+.page-intro p {
+  color: #E5EDE5;
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+/* =====================================
+   CONTACT INFORMATION
+===================================== */
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 20px 0;
+  border-bottom: 1px solid #E9EDE6;
+}
+
+.contact-item:last-child {
+  border-bottom: none;
+}
+
+.contact-label {
+  display: block;
+  color: #879188;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.contact-item p,
+.contact-item a {
+  color: #315D45;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.contact-item a:hover {
+  color: #66836A;
+  text-decoration: underline;
+}
+
+/* =====================================
+   INTERNSHIP INFORMATION
+===================================== */
+
+.internship-card {
+  background: #F0F3EC;
+  border: 1px solid #DFE7DC;
+  padding: 28px;
+  border-radius: 10px;
+}
+
+.internship-card h3 {
+  color: #244C3A;
+  margin-bottom: 12px;
+}
+
+.internship-card p {
+  color: #526458;
+  font-size: 14px;
+}
+
+.internship-dates {
+  display: inline-block;
+  background: #244C3A;
+  color: #FFFFFF;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+/* =====================================
+   CONTACT BUTTON
+===================================== */
+
+.contact-button {
+  display: inline-block;
+  background: #244C3A;
+  color: #FFFFFF;
+  padding: 12px 23px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 15px;
+  transition: all 0.3s ease;
+}
+
+.contact-button:hover {
+  background: #315D45;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+/* =====================================
+   ACADEMIC REFERENCE
+===================================== */
+
+.reference-card {
+  background: #FFFFFF;
+  border: 1px solid #E5E9E2;
+  border-left: 4px solid #66836A;
+  padding: 25px;
+  border-radius: 8px;
+}
+
+.reference-card h3 {
+  color: #244C3A;
+  margin-bottom: 8px;
+}
+
+.reference-card p {
+  color: #59635B;
+  font-size: 14px;
+  margin-bottom: 7px;
+}
+
+.reference-card a {
+  color: #52775B;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.reference-card a:hover {
+  text-decoration: underline;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 600px) {
+
+  .page-intro {
+    padding: 28px 22px;
+  }
+
+  .page-intro h2 {
+    font-size: 23px;
+  }
+
+  .internship-card,
+  .reference-card {
+    padding: 22px;
+  }
+
+  .contact-item {
+    gap: 12px;
+  }
+}

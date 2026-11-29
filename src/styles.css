@@ -1,1 +1,193 @@
-/* You can add global styles to this file, and also import other style files */
+
+/* =====================================
+   GLOBAL SETTINGS
+===================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #F5F3EA;
+  color: #343B36;
+  line-height: 1.7;
+}
+
+/* =====================================
+   HEADER & NAVIGATION
+===================================== */
+
+header {
+  background: #244C3A;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 32px 20px;
+}
+
+header h1 {
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 18px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+nav a {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 9px 19px;
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #FFFFFF;
+  color: #244C3A;
+}
+
+/* =====================================
+   MAIN CONTENT
+===================================== */
+
+main {
+  max-width: 1080px;
+  margin: 55px auto;
+  padding: 0 25px;
+}
+
+section {
+  background-color: #FFFFFF;
+  margin-bottom: 30px;
+  padding: 38px;
+  border-radius: 12px;
+  border: 1px solid #E5E9E2;
+  box-shadow: 0 5px 20px rgba(36, 76, 58, 0.05);
+}
+
+/* =====================================
+   HEADINGS
+===================================== */
+
+h2 {
+  color: #244C3A;
+  font-size: 23px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #E5EADF;
+}
+
+h3 {
+  color: #315D45;
+  font-size: 18px;
+  font-weight: 650;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 12px;
+}
+
+ul {
+  padding-left: 22px;
+}
+
+li {
+  margin-bottom: 9px;
+}
+
+li::marker {
+  color: #66836A;
+}
+
+/* =====================================
+   LINKS & BUTTONS
+===================================== */
+
+a {
+  color: #52775B;
+  transition: 0.3s ease;
+}
+
+a:hover {
+  color: #244C3A;
+}
+
+button,
+.primary-button,
+.contact-button {
+  cursor: pointer;
+}
+
+/* =====================================
+   PROFILE IMAGE
+===================================== */
+
+.profile-picture {
+  width: 185px;
+  height: 185px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+  border: 5px solid #E5EADF;
+  box-shadow: 0 5px 18px rgba(36, 76, 58, 0.12);
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+  background-color: #244C3A;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 22px;
+  margin-top: 55px;
+  font-size: 13px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+
+  header {
+    padding: 25px 15px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+
+  main {
+    margin: 30px auto;
+    padding: 0 16px;
+  }
+
+  section {
+    padding: 25px 20px;
+  }
+
+  .profile-picture {
+    width: 150px;
+    height: 150px;
+  }
+}
